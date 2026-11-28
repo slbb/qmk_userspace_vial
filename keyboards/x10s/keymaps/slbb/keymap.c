@@ -2,8 +2,8 @@
 // #include <stdio.h>
 #include "leds.c"
 
-#define AFW_TAB A(KC_ESC)   // App Forword
-#define ABW_TAB LSA(KC_ESC) // App Backword
+#define AFW_TAB LSA(KC_ESC) // App Forword
+#define ABW_TAB A(KC_ESC)   // App Backword
 #define TFW_TAB C(KC_TAB)   // Tab Forword
 #define TBW_TAB LCS(KC_TAB) // Tab Backword
 
